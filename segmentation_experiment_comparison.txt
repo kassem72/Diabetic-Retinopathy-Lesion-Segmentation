@@ -1,0 +1,31 @@
+IDRiD Segmentation Experiment Comparison
+=====================================
+Experiment: unet_standard
+  Encoder weights: none
+  Epochs ran: 40
+  Best epoch: 40
+  Best val Dice: 0.6929
+  Best val IoU: 0.5441
+  Best val Loss: 0.3331
+  Best threshold: 0.70
+  Threshold-tuned Dice: 0.6941
+  Threshold-tuned IoU: 0.5457
+  Checkpoint: C:\Users\moham\OneDrive\Desktop\COLLEGE\Deep Learning\Project\best_unet_standard.pth
+
+Experiment: unet_pretrained
+  Encoder weights: imagenet
+  Epochs ran: 34
+  Best epoch: 26
+  Best val Dice: 0.7447
+  Best val IoU: 0.6026
+  Best val Loss: 0.2896
+  Best threshold: 0.35
+  Threshold-tuned Dice: 0.7450
+  Threshold-tuned IoU: 0.6027
+  Checkpoint: C:\Users\moham\OneDrive\Desktop\COLLEGE\Deep Learning\Project\best_unet_pretrained.pth
+
+Winner by best validation Dice: unet_pretrained (0.7447)
+
+Error analysis hypotheses:
+- False positives: vessel/illumination artifacts mimic lesions.
+- False negatives: tiny lesions lost after resize and class imbalance.

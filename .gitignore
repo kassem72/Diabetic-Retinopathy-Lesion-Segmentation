@@ -1,0 +1,19 @@
+# Python environments
+.venv/
+.venv310/
+
+# Dataset folders (keep local)
+DR_Training_Set/
+DR_Testing_Set/
+
+# Large model checkpoints
+*.pth
+
+# Jupyter and Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db

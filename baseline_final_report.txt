@@ -1,0 +1,17 @@
+IDRiD Binary Lesion Segmentation - Baseline Report
+===============================================
+Generated at: 2026-04-11 13:58:45
+Device: cpu
+Epochs ran: 34
+Best epoch: 32
+Best validation Dice: 0.7415
+Best validation IoU: 0.5977
+Best validation Loss: 0.2868
+Final train Dice: 0.7622
+Final validation Dice: 0.7387
+Final train IoU: 0.6250
+Final validation IoU: 0.5967
+Best checkpoint: C:\Users\moham\OneDrive\Desktop\COLLEGE\Deep Learning\Project\best_baseline_unet.pth
+Best threshold: 0.30
+Threshold-tuned Dice: 0.7416
+Threshold-tuned IoU: 0.5999
