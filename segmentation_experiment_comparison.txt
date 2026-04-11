@@ -10,7 +10,7 @@ Experiment: unet_standard
   Best threshold: 0.70
   Threshold-tuned Dice: 0.6941
   Threshold-tuned IoU: 0.5457
-  Checkpoint: C:\Users\moham\OneDrive\Desktop\COLLEGE\Deep Learning\Project\best_unet_standard.pth
+  Checkpoint: best_unet_standard.pth
 
 Experiment: unet_pretrained
   Encoder weights: imagenet
@@ -22,7 +22,7 @@ Experiment: unet_pretrained
   Best threshold: 0.35
   Threshold-tuned Dice: 0.7450
   Threshold-tuned IoU: 0.6027
-  Checkpoint: C:\Users\moham\OneDrive\Desktop\COLLEGE\Deep Learning\Project\best_unet_pretrained.pth
+  Checkpoint: best_unet_pretrained.pth
 
 Winner by best validation Dice: unet_pretrained (0.7447)
 

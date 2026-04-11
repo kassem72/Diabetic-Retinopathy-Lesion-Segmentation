@@ -11,7 +11,7 @@ Final train Dice: 0.7622
 Final validation Dice: 0.7387
 Final train IoU: 0.6250
 Final validation IoU: 0.5967
-Best checkpoint: C:\Users\moham\OneDrive\Desktop\COLLEGE\Deep Learning\Project\best_baseline_unet.pth
+Best checkpoint: best_baseline_unet.pth
 Best threshold: 0.30
 Threshold-tuned Dice: 0.7416
 Threshold-tuned IoU: 0.5999

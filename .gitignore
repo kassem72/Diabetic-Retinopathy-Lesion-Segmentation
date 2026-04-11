@@ -9,6 +9,8 @@ DR_Testing_Set/
 # Large model checkpoints
 *.pth
 
+# Local environment overrides
+
 # Jupyter and Python cache
 .ipynb_checkpoints/
 __pycache__/
@@ -17,3 +19,5 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
